@@ -4,6 +4,7 @@ on:
     branches:
       - staging
       - main
+      - feature/ci-cd-pipeline
 jobs:
   test:
     runs-on: ubuntu-latest
