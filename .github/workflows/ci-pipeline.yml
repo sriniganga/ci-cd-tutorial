@@ -1,6 +1,6 @@
 name: CI Pipeline to staging/production environment
 on:
-  pull_request:
+  push:
     branches:
       - staging
       - main
